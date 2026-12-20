@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mika Bank Mode</string>
+    <string name="screen_title">Mika Bank Mode</string>
+    <string name="status_loading">Checking status…</string>
+    <string name="status_format">%1$s\n%2$s</string>
+    <string name="status_bank_mode_active">Bank mode is ON — Mika is frozen.</string>
+    <string name="status_bank_mode_inactive">Bank mode is OFF — Mika is active.</string>
+    <string name="status_shizuku_not_running">Shizuku is not running. Open Shizuku and start it first.</string>
+    <string name="status_shizuku_not_granted">Shizuku is running, but this app is not authorized yet. The next action will ask for permission.</string>
+    <string name="status_shizuku_ready">Shizuku is running and authorized.</string>
+    <string name="intro_bank_mode">Some banking and payment apps refuse to run while another app has an accessibility service enabled. Bank Mode temporarily removes Mika’s accessibility service and freezes Mika through Shizuku, without root.</string>
+    <string name="intro_shizuku">Shizuku gives this companion the same permissions as ADB, so it can change accessibility settings and stop Mika. Start Shizuku and grant this app access first. After a reboot, start Shizuku again.</string>
+    <string name="button_freeze">Freeze Mika (enter bank mode)</string>
+    <string name="button_restore">Restore Mika (exit bank mode)</string>
+    <string name="restore_note">Restoring enables Mika and brings it to the foreground so its accessibility service can reconnect.</string>
+    <string name="button_open_shizuku">Open Shizuku</string>
+    <string name="shortcuts_hint">Tip: add the Bank Mode tile in Quick Settings, or long-press this app’s icon for the freeze and restore shortcuts.</string>
+    <string name="shortcut_freeze_short">Bank mode on</string>
+    <string name="shortcut_freeze_long">Freeze Mika for banking apps</string>
+    <string name="shortcut_restore_short">Restore Mika</string>
+    <string name="shortcut_restore_long">Restore Mika and its accessibility service</string>
+    <string name="tile_label">Bank mode</string>
+    <string name="tile_subtitle_active">Mika frozen</string>
+    <string name="tile_subtitle_inactive">Tap to freeze</string>
+    <string name="toast_freeze_done">Bank mode is on. Mika is frozen and its accessibility service is removed.</string>
+    <string name="toast_unfreeze_done">Bank mode is off. Mika is restored and its accessibility service is back.</string>
+    <string name="toast_already_frozen">Bank mode is already on.</string>
+    <string name="toast_already_active">Bank mode is already off.</string>
+    <string name="toast_action_failed">Action failed: %1$s</string>
+    <string name="toast_shizuku_not_running">Start Shizuku first, then try again.</string>
+    <string name="toast_permission_needed">Allow this app in the Shizuku prompt to continue.</string>
+    <string name="toast_permission_denied">Shizuku permission was not granted.</string>
+    <string name="toast_shizuku_not_installed">Shizuku is not installed.</string>
+    <string name="toast_open_shizuku_failed">Could not open Shizuku.</string>
+    <string name="unknown_error">Unknown error</string>
+</resources>

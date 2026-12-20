@@ -62,6 +62,7 @@ mlkit-text-recognition-chinese = { module = "com.google.mlkit:text-recognition-c
 zxing-core = { module = "com.google.zxing:core", version.ref = "zxing" }
 shizuku-api = { module = "dev.rikka.shizuku:api", version.ref = "shizuku" }
 shizuku-provider = { module = "dev.rikka.shizuku:provider", version.ref = "shizuku" }
+shizuku-aidl = { module = "dev.rikka.shizuku:aidl", version.ref = "shizuku" }
 sqlite-jdbc = { module = "org.xerial:sqlite-jdbc", version.ref = "sqliteJdbc" }
 
 [plugins]

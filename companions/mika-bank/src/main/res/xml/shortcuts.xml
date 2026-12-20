@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_bank_mode"
+        android:shortcutId="freeze_mika"
+        android:shortcutLongLabel="@string/shortcut_freeze_long"
+        android:shortcutShortLabel="@string/shortcut_freeze_short">
+        <intent
+            android:action="com.wangzan101.mika.bankmode.action.FREEZE"
+            android:targetClass="com.wangzan101.mika.bankmode.BankModeActionActivity"
+            android:targetPackage="com.wangzan101.mika.bankmode" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_bank_mode"
+        android:shortcutId="restore_mika"
+        android:shortcutLongLabel="@string/shortcut_restore_long"
+        android:shortcutShortLabel="@string/shortcut_restore_short">
+        <intent
+            android:action="com.wangzan101.mika.bankmode.action.UNFREEZE"
+            android:targetClass="com.wangzan101.mika.bankmode.BankModeActionActivity"
+            android:targetPackage="com.wangzan101.mika.bankmode" />
+    </shortcut>
+</shortcuts>

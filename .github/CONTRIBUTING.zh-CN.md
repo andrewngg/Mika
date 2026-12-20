@@ -33,7 +33,7 @@ tools/check.sh                                # CI 跑的全部检查；也可�
 
 调试包不做预先编译，界面会慢好几倍；判断流畅度请用 perf 包。
 
-- 仓库有两个模块：`:core` 是纯 Kotlin，主循环、工具、提示词、知识都在这里，可以在电脑上用单测和假模型跑；`:app` 是安卓宿主。
+- 仓库有两个核心模块和一个可选配套应用：`:core` 是纯 Kotlin，主循环、工具、提示词、知识都在这里，可以在电脑上用单测和假模型跑；`:app` 是安卓宿主；`:companions:mika-bank` 是可选的银行模式配套应用，借助 Shizuku 在敏感应用打开期间临时冻结 Mika。
 - README 里夹在 `generated` 标记之间的段落由 `./gradlew updateReadme` 生成，不要手改；单元测试会检查它们没过期。
 - README 有几种语言：仓库根目录的英文 `README.md` 是原文，译文都在 `docs/readme/`。改了 README.md 以后，`ReadmeTranslationsTest` 会列出过期的译文并给出要换上的新指纹。欢迎母语使用者直接提 PR 改进译文。
 - 沙箱的原生程序和自带运行环境已在仓库里；重新构建见 [`tools/sandbox/README.md`](../tools/sandbox/README.md)。

@@ -24,4 +24,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "Mika"
-include(":core", ":app")
+include(":core", ":app", ":companions:mika-bank")

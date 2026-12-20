@@ -326,9 +326,9 @@ THE SOFTWARE.
 ## Shizuku API
 
 - Project: https://github.com/RikkaApps/Shizuku-API
-- Artifacts: `dev.rikka.shizuku:api:13.1.5`, `dev.rikka.shizuku:provider:13.1.5`
+- Artifacts: `dev.rikka.shizuku:api:13.1.5`, `dev.rikka.shizuku:provider:13.1.5`, `dev.rikka.shizuku:aidl:13.1.5`
 - License: Apache-2.0
-- Usage: Library dependency used to optionally bind a local privileged user service when Shizuku is already installed, running, and authorized by the user.
+- Usage: Library dependency used to optionally bind a local privileged user service when Shizuku is already installed, running, and authorized by the user. The optional `companions/mika-bank` app also uses the Shizuku shell API to read and restore Mika's accessibility settings while bank mode is on.
 ## MCP 服务品牌 logo（mcp/mcp-logos.json）
 
 - Source: https://www.npmjs.com/package/simple-icons（Simple Icons, 钉死版本 16.38.1 + 14.11.0 + 11.15.0）

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mika 银行模式</string>
+    <string name="screen_title">Mika 银行模式</string>
+    <string name="status_loading">正在检查状态…</string>
+    <string name="status_format">%1$s\n%2$s</string>
+    <string name="status_bank_mode_active">银行模式已开启 —— Mika 已冻结。</string>
+    <string name="status_bank_mode_inactive">银行模式已关闭 —— Mika 正常运行。</string>
+    <string name="status_shizuku_not_running">Shizuku 未运行，请先打开 Shizuku 并启动服务。</string>
+    <string name="status_shizuku_not_granted">Shizuku 正在运行，但尚未授权本应用。下一次操作会请求授权。</string>
+    <string name="status_shizuku_ready">Shizuku 正在运行且已授权。</string>
+    <string name="intro_bank_mode">部分银行和支付应用在其他应用开启无障碍服务时无法运行。银行模式会通过 Shizuku 临时移除 Mika 的无障碍服务并冻结 Mika，无需 root。</string>
+    <string name="intro_shizuku">Shizuku 让这个配套应用拥有与 ADB 相同的权限，因此可以修改无障碍设置并停止 Mika。请先启动 Shizuku 并授权本应用。手机重启后需要重新启动 Shizuku。</string>
+    <string name="button_freeze">冻结 Mika（进入银行模式）</string>
+    <string name="button_restore">恢复 Mika（退出银行模式）</string>
+    <string name="restore_note">恢复时会重新启用 Mika 并把它带到前台，以便无障碍服务重新连接。</string>
+    <string name="button_open_shizuku">打开 Shizuku</string>
+    <string name="shortcuts_hint">提示：可以在快捷设置中加入“银行模式”磁贴，或长按本应用图标使用冻结和恢复快捷方式。</string>
+    <string name="shortcut_freeze_short">进入银行模式</string>
+    <string name="shortcut_freeze_long">冻结 Mika，供银行类应用使用</string>
+    <string name="shortcut_restore_short">恢复 Mika</string>
+    <string name="shortcut_restore_long">恢复 Mika 及其无障碍服务</string>
+    <string name="tile_label">银行模式</string>
+    <string name="tile_subtitle_active">Mika 已冻结</string>
+    <string name="tile_subtitle_inactive">点按冻结</string>
+    <string name="toast_freeze_done">银行模式已开启。Mika 已冻结，无障碍服务已移除。</string>
+    <string name="toast_unfreeze_done">银行模式已关闭。Mika 已恢复，无障碍服务已重新启用。</string>
+    <string name="toast_already_frozen">银行模式已经开启。</string>
+    <string name="toast_already_active">银行模式已经关闭。</string>
+    <string name="toast_action_failed">操作失败：%1$s</string>
+    <string name="toast_shizuku_not_running">请先启动 Shizuku，然后再试。</string>
+    <string name="toast_permission_needed">请在 Shizuku 弹窗中允许本应用继续。</string>
+    <string name="toast_permission_denied">未获得 Shizuku 授权。</string>
+    <string name="toast_shizuku_not_installed">尚未安装 Shizuku。</string>
+    <string name="toast_open_shizuku_failed">无法打开 Shizuku。</string>
+    <string name="unknown_error">未知错误</string>
+</resources>

@@ -33,7 +33,7 @@ tools/check.sh                                # everything CI runs; or one part:
 
 The debug build is not precompiled and its UI is several times slower; use the perf build to judge smoothness.
 
-- The repository has two modules: `:core` is pure Kotlin and holds the main loop, tools, prompts and knowledge, and can be run on a computer with unit tests and a fake model; `:app` is the Android host.
+- The repository has two core modules and an optional companion app: `:core` is pure Kotlin and holds the main loop, tools, prompts and knowledge, and can be run on a computer with unit tests and a fake model; `:app` is the Android host; `:companions:mika-bank` is the optional Bank Mode companion that uses Shizuku to temporarily freeze Mika while sensitive apps are open.
 - README sections between the `generated` markers are produced by `./gradlew updateReadme`; don't edit them by hand. Unit tests check that they are up to date.
 - The README comes in several languages: the English `README.md` at the root is the original and the translations are in `docs/readme/`. When README.md changes, `ReadmeTranslationsTest` lists the stale translations and prints the new fingerprint to put at their top. Native speakers are welcome to improve a translation with a PR.
 - The sandbox's native binaries and bundled runtime are checked into the repository; to rebuild them see [`tools/sandbox/README.md`](../tools/sandbox/README.md).

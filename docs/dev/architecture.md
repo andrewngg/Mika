@@ -6,10 +6,11 @@
 
 ## 1. 模块与分层
 
-仓库有两个 Gradle 模块:
+仓库有两个核心 Gradle 模块和一个可选配套应用:
 
 - `:core`:纯 Kotlin(JVM),不依赖安卓。主循环、工具、能力的平台无关部分、上下文、核查、记忆、知识、触发器、运行记录都在这里,可以在电脑上用单测和假模型跑。提示词、内置知识与技能是它的资源(`core/src/main/resources/`)。
 - `:app`:安卓宿主。界面、前台服务、虚拟屏、无障碍、内置手机助手、WebView、沙箱、文件存储,以及 `:core` 里各个接口的安卓实现。
+- `:companions:mika-bank`:可选的银行模式配套应用。它在敏感应用打开期间通过 Shizuku 临时移除 Mika 的无障碍服务并冻结 Mika,退出后恢复原状态;不进入主 APK,也不改变主应用的模块边界。
 
 另有可选的独立 Go 网关 `companions/relay/`,用于单用户、单设备的公网远程 CLI / MCP。它不进入 APK,手机通过出站 WSS 接入;部署和手机鉴权见 [remote-mcp.md](remote-mcp.md)。
 
@@ -51,7 +52,7 @@
 | 目录 | 放什么 |
 |---|---|
 | `app/`、`core/` | 两个 Gradle 模块 |
-| `companions/` | 不进 APK、单独发布给用户的配套程序:`mika`(电脑端 CLI 与 Agent 技能)、`mika-feishu`(飞书连接器)、`relay`(Go 远程网关) |
+| `companions/` | 不进 APK、单独发布给用户的配套程序:`mika`(电脑端 CLI 与 Agent 技能)、`mika-feishu`(飞书连接器)、`mika-bank`(Android 银行模式配套应用)、`relay`(Go 远程网关) |
 | `plugins/` | 官方插件;`plugins/examples/` 是给插件作者看的示例 |
 | `tools/` | 只给开发用的脚本:翻译检查、MCP 目录生成、标志资源生成、沙箱运行环境构建、日志拉取、离线语音包发布 |
 | `eval/` | 真机评测题 |

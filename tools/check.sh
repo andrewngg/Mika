@@ -28,9 +28,9 @@ cli() {
 app() {
   (cd companions/tailscale && go vet ./... && go test ./...)
   # assembleDebug 验证单测碰不到的打包路径；设备测试只编译、不运行。
-  ./gradlew :app:testDebugUnitTest :app:assembleDebug :app:compileDebugAndroidTestKotlin --stacktrace
+  ./gradlew :app:testDebugUnitTest :app:assembleDebug :app:compileDebugAndroidTestKotlin :companions:mika-bank:testDebugUnitTest :companions:mika-bank:assembleDebug --stacktrace
   # 存量问题冻结在 app/lint-baseline.xml，只拦新增的错误级问题。
-  ./gradlew :app:lintDebug --stacktrace
+  ./gradlew :app:lintDebug :companions:mika-bank:lintDebug --stacktrace
 }
 
 relay() {
